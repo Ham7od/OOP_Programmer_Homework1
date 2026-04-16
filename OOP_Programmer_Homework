@@ -1,0 +1,226 @@
+#include <iostream>
+using namespace std;
+// بسم الله الرحمن الرحيم  
+
+class clsProgrammer
+{
+	int _ID ;
+	string _FirstName;
+	string _LastName;
+	short _Age;
+	string _Title;
+	string _Email;
+	string _Phone;
+	string _Salary;
+	string _Department;
+	string _MainProgrammingLanguage;
+	 
+public:
+
+
+	clsProgrammer(int ID, string FirstName, string LastName,short Age, string Title, string Email, string Phone, string Salary,
+		string Department, string MainProgrammingLanguage)
+	{
+		_ID = ID;
+		_FirstName = FirstName;
+		_LastName = LastName;
+		_Age = Age;
+		_Title = Title;
+		_Email = Email;
+		_Phone = Phone;
+		_Salary = Salary;
+		_Department = Department;
+		_MainProgrammingLanguage = MainProgrammingLanguage;
+
+
+	}
+
+	void ReadInfo()
+	{
+		cout << "Please enter First Name: ";
+		cin >> _FirstName;
+
+		cout << "Please enter Last Name: ";
+		cin >> _LastName;
+
+		cout << "Please enter Age: ";
+		cin >> _Age;
+
+		cout << "Please enter Title: ";
+		cin >> _Title;
+
+		cout << "Please enter Email: ";
+		cin >> _Email;
+
+		cout << "Please enter Phone: ";
+		cin >> _Phone;
+
+		cout << "Please enter Salary: ";
+		cin >> _Salary;
+
+		cout << "Please enter Department: ";
+		cin >> _Department;
+
+		cout << "Please enter Main Programming Language: ";
+		cin >> _MainProgrammingLanguage;
+	}
+
+	void SendWelcomeMessage(string SMS)
+	{
+		cout << SMS << " " << _FirstName << " \n";
+	}
+
+	void SendEmail(string Subject)
+	{
+		cout << " Email Sent: \"" << Subject << "\" to: " << _Email << " successfully.\n";
+	}
+
+	void SendSMS(string SMS)
+	{
+		
+		cout << " SMS Sent: \"" << SMS << "\" To: " << _Phone << " successfully\n";
+	}
+
+	int ID()
+	{
+		return _ID;
+	}
+
+	void SetFirstName(string FirstName)
+	{
+		_FirstName = FirstName;
+	}
+
+	string FirstName()
+	{
+		return _FirstName;
+	}
+
+	void SetLastName(string LastName)
+	{
+
+		_LastName = LastName;
+	}
+
+	string LastName()
+	{
+		return _LastName;
+	}
+
+	void SetAge(short Age)
+	{
+		_Age = Age;
+	}
+
+	short Age()
+	{
+		return _Age;
+	}
+
+	string FullName()
+	{
+		return _FirstName + " " + _LastName;
+	}
+
+
+	void SetTitle(string Title)
+	{
+		_Title = Title;
+	}
+
+	string Title()
+	{
+		return _Title;
+	}
+
+	void SetEmail(string Email)
+	{
+		_Email = Email;
+	}
+
+	string Email()
+	{
+		return _Email ;
+	}
+
+	void SetPhone(string Phone)
+	{
+		_Phone = Phone;
+	}
+
+	string Phone()
+	{
+		return _Phone;
+	}
+
+	void SetSalary(string Salary)
+	{
+		_Salary = Salary;
+	}
+
+	string Salary()
+	{
+		return _Salary;
+	}
+
+	void SetDepartment(string Department)
+	{
+		_Department = Department;
+	}
+
+	string Department()
+	{
+		return _Department;
+	}
+
+	void SetMainProgrammingLanguage(string MainProgrammingLanguage)
+	{
+		_MainProgrammingLanguage = MainProgrammingLanguage;
+	}
+
+	string MainProgrammingLanguage()
+	{
+		return _MainProgrammingLanguage;
+	}
+
+
+	void Print()
+	{
+		cout << "\n Info: \n";
+		cout << " _______________________" << endl;
+		cout << " ID                     : " << _ID << endl;
+		cout << " FirstName              : " << _FirstName << endl;
+		cout << " LastName               : " << _LastName << endl;
+		cout << " Age                    : " << _Age << endl;
+		cout << " FullName               : " << FullName() << endl;
+		cout << " Title                  : " << _Title << endl;
+		cout << " Email                  : " << _Email << endl;
+		cout << " Phone                  : " << _Phone << endl;
+		cout << " Salary                 : " << _Salary << endl;
+		cout << " Department             : " << _Department << endl;
+		cout << " MainProgrammingLanguage: " << _MainProgrammingLanguage << endl;
+		cout << " _______________________" << endl;
+
+	}
+
+
+};
+
+
+int main()
+{
+
+	clsProgrammer P1(50, "", "", 0, "", "", "","", "", "");
+	P1.ReadInfo();
+	
+	P1.Print();
+	
+	P1.SendWelcomeMessage(" Welcome to our company, Mr.");
+
+	P1.SendEmail(" Your registration is complete.");
+	P1.SendSMS(" Your OTP code is 1234 ");
+	
+
+	
+	return 0;
+}    
